@@ -1,0 +1,11 @@
+- [ ] `Starting a Sketch...` (bạn đang học dở), `
+- [ ] Automatic Relations`, `
+- [ ] Sketch Contours`, `
+- [ ] Design Intent: Part Orientation`, `
+- [ ] Editing Parts`, `
+- [ ] Editing Sketches`, `
+- [ ] Drawings and Detailing`, `
+- [ ] Hole Wizard`, 
+- [ ] Applying Material Properties`, `
+- [ ] Using the Measure 
+- [ ] Mass Properties Tools`
